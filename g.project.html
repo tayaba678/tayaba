@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daraz Clone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    /* Header */
+    .header {
+      background: #f57224;
+      padding: 10px 20px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo { font-size: 28px; font-weight: bold; }
+    .search-bar {
+      flex: 1;
+      margin: 0 20px;
+      display: flex;
+      font:white;
+    }
+    .search-bar input {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 3px 0 0 3px;
+    }
+    .search-bar button {
+      padding: 10px 20px;
+      border: none;
+      background: #333;
+      color: white;
+      border-radius: 0 3px 3px 0;
+      cursor: pointer;
+    }
+
+    /* Categories bar */
+    .categories {
+      background: white;
+      padding: 10px 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    /* Banner */
+    .banner {
+      margin: 15px auto;
+      width: 95%;
+    }
+    .banner img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    /* Products Section */
+    .container {
+      width: 95%;
+      margin: 20px auto;
+    }
+    .section-title {
+      font-size: 20px;
+      margin: 20px 0 10px 0;
+      font-weight: bold;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    /* Product Card - Daraz style */
+    .product-card {
+      background: white;
+      border-radius: 5px;
+      padding: 10px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .product-card:hover {
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transform: translateY(-3px);
+    }
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .product-title {
+      font-size: 14px;
+      margin: 8px 0;
+      height: 40px;
+      overflow: hidden;
+    }
+    .product-price {
+      color: #f57224;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #9e9e9e;
+      font-size: 12px;
+      margin-left: 5px;
+    }
+    .rating {
+      color: #ffc107;
+      font-size: 12px;
+    }
+    .buy-btn {
+      background: #f57224;
+      color: white;
+      border: none;
+      width: 100%;
+      padding: 8px;
+      border-radius: 3px;
+      margin-top: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .buy-btn:hover {
+      background: #d9601a;
+    }
+
+    /* Footer */
+    .footer {
+      background: #2e2e54;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  
+
+  <!-- Header -->
+  <div class="header">
+   <div class="logo">Daraz.shop</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search in Daraz">
+      <button>Search</button>
+    </div>
+   <a href="C:\Users\ADMIN\Desktop\fr.html"> <div>Login </a>| Cart 🛒</div>
+  </div>
+
+ <!-- Categories -->
+  <div class="categories">
+      <span> <a href="C:\Users\ADMIN\Desktop\cove111r.html"> Electronics </a></span>
+    <span>Fashion</span>
+    <span>Home</span>
+    <span>Beauty</span>
+    <span>Sports</span>
+    <span>Contacts</span>
+  </div>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=1200" alt="Sale Banner">
+  </div>
+
+  <!-- Products -->
+  <div class="container">
+    <div class="section-title">Flash Sale 🔥</div>
+    <div class="products">
+
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hgt67.jpg" class="w-100">
+        <div class="product-title">Sports Shoes Comfortable and Stylish</div>
+        <div class="product-price">Rs 2,999 <span class="old-price">Rs 4,500</span></div>
+        <div class="rating">★★☆ 4.5</div>
+       <a href="C:\Users\ADMIN\Desktop\Final Project\kk.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+        <img src="C:\Users\ADMIN\Desktop\memon\gatr5467.jpg" class="w-100">
+        <div class="product-title">Gold Stylish Watch for Men</div>
+        <div class="product-price">Rs 4,999 <span class="old-price">Rs 7,000</span></div>
+        <div class="rating">★★★ 5.0</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\watch.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800" class="w-100">
+        <div class="product-title">Smart Watch with Bluetooth Calling</div>
+        <div class="product-price">Rs 7,999 <span class="old-price">Rs 12,000</span></div>
+        <div class="rating">★★☆ 4.2</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\samrt watch.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+         <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800" class="w-100">
+        <div class="product-title">Latest Android Mobile Phone 8GB RAM</div>
+        <div class="product-price">Rs 44,999 <span class="old-price">Rs 55,000</span></div>
+        <div class="rating">★★★★★ 4.9</div>
+      <a href="C:\Users\ADMIN\Desktop\Final Project\mobile.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphones">
+        <div class="product-title">Wireless Bluetooth Headphones</div>
+        <div class="product-price">Rs 2,499 <span class="old-price">Rs 4,500</span></div>
+        <div class="rating">★★☆ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\headphones.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+     <img src="C:\Users\ADMIN\Desktop\memon\gatrf.jpg" class="w-100">
+        <div class="product-title">Leather school bag for men</div>
+        <div class="product-price">Rs 3,999 <span class="old-price">Rs 5,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\bags.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+        <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\hagt546.jpg" class="w-100">
+        <div class="product-title">very girl deserves a beatiful dresses</div>
+        <div class="product-price">Rs 4,000 <span class="old-price">Rs 6,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\dresses.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+    <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\jhy67.jpg" class="w-100">
+        <div class="product-title">women simple jewelry</div>
+        <div class="product-price">Rs 2,499 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\jewelry.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+       <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\ges87.jpg" class="w-100">
+        <div class="product-title">women dresses</div>
+        <div class="product-price">Rs 3,499 <span class="old-price">Rs 5,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+      <a href="C:\Users\ADMIN\Desktop\Final Project\simple dresses.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+     <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\bg6.jpg" class="w-100">
+        <div class="product-title">women partybags</div>
+        <div class="product-price">Rs 3,999 <span class="old-price">Rs 6,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\girls bag.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+       <div class="product-card">
+           <img src="C:\Users\ADMIN\Desktop\memon\hagt56.jpg" class="w-100">
+        <div class="product-title">Flawlees skin,soft blush a sub</div>
+        <div class="product-price">Rs 2,499 <span class="old-price">Rs 3,400</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\makep up.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+         <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\hagt5.jpg" class="w-100">
+        <div class="product-title">professional automat hair curler</div>
+        <div class="product-price">Rs 2,000 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\hair.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+       <div class="product-card">
+      <img src="C:\Users\ADMIN\Desktop\memon\huy56 (2).jpg" class="w-100">
+        <div class="product-title">Durable and leak-proof stainless.</div>
+        <div class="product-price">Rs 8,00 <span class="old-price">Rs 1,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+       <a href="C:\Users\ADMIN\Desktop\Final Project\bootal.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+ 
+     <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hagt.jpg"class="w-100">
+        <div class="product-title">women sendal .</div>
+        <div class="product-price">Rs 2,500 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+     <a href="C:\Users\ADMIN\Desktop\Final Project\girls sendal.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+    <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\makep up\7.jpg"class="w-100">
+        <div class="product-title">Baby dress</div>
+        <div class="product-price">Rs 3,500 <span class="old-price">Rs 4,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+    <a href="C:\Users\ADMIN\Desktop\Final Project\baby dress.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+    <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\uyt\al.jpg"class="w-100">
+        <div class="product-title">boys sendal</div>
+        <div class="product-price">Rs 6,000 <span class="old-price">Rs 7,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\boys sendal.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hy6.jpg" class="w-100">
+        <div class="product-title">Long lasting premium perfume.</div>
+        <div class="product-price">Rs 6,000 <span class="old-price">Rs 8,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\prefum.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\1345.jpg" class="w-100">
+        <div class="product-title">room dizan sheets.</div>
+        <div class="product-price">Rs 2,499 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\room.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+         <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\9877.jpg"class="w-100">
+        <div class="product-title">room ligths</div>
+        <div class="product-price">Rs 1,499 <span class="old-price">Rs 1,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\light.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+       <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\6457es.jpg" class="w-100">
+        <div class="product-title">Brithday room decoration</div>
+        <div class="product-price">Rs 2,399 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\brithday.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+        <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\lo90.jpg" class="w-100">
+        <div class="product-title">stylish bracelet for girls</div>
+        <div class="product-price">Rs 5,99 <span class="old-price">Rs 700</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\bracelet.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\t679.jpg" class="w-100">
+        <div class="product-title">simlpe cup for girls</div>
+        <div class="product-price">Rs 1,299 <span class="old-price">Rs 18,00</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\cup.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div> 
+
+       <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\jh679.jpg"class="w-100">
+        <div class="product-title">ice cream glasses</div>
+        <div class="product-price">Rs 2,599 <span class="old-price">Rs 3,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\ice.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>       
+
+        <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\mnh.jpg"class="w-100">
+        <div class="product-title">bad room sheets styles</div>
+        <div class="product-price">Rs 1,000 <span class="old-price">Rs 1,500</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+       <a href="C:\Users\ADMIN\Desktop\Final Project\sheets.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hg60.jpg" class="w-100">
+        <div class="product-title">birthday table sheets</div>
+        <div class="product-price">Rs 6,500 <span class="old-price">Rs 9,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\table.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+       <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hg568.jpg"class="w-100">
+        <div class="product-title">beautiful flowers</div>
+        <div class="product-price">Rs 3,99 <span class="old-price">Rs 5,50</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\flower.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hgy6789.jpg"class="w-100">
+        <div class="product-title">glasses</div>
+        <div class="product-price">Rs 13,99 <span class="old-price">Rs 16,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+         <a href="C:\Users\ADMIN\Desktop\Final Project\hhhhhhhh.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+        <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\hgt5.jpg" class="w-100">
+        <div class="product-title">moblie cover</div>
+        <div class="product-price">Rs 5,50 <span class="old-price">Rs 7,00</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\cover.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div> 
+
+      
+        <div class="product-card">
+       <img src="C:\Users\ADMIN\Desktop\memon\jhy.jpg"class="w-100">
+        <div class="product-title">hair Oil</div>
+        <div class="product-price">Rs 1,99 <span class="old-price">Rs 2,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\oil.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+      <div class="product-card">
+         <img src="C:\Users\ADMIN\Desktop\memon\gatree.jpg" class="w-100">
+        <div class="product-title">look for water-resistant warm fleece</div>
+        <div class="product-price">Rs 3,000 <span class="old-price">Rs 4,000</span></div>
+        <div class="rating">★★★★★ 4.3</div>
+        <a href="C:\Users\ADMIN\Desktop\Final Project\jecket.html"><button class="btn buy-btn">Buy Now</button></a>
+      </div>
+
+    </div>
+  </div>
+        
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>© 2026 Daraz Clone. Made with ❤️ | All rights reserved</p>
+  </div>
+
+</body>
+</html> 
